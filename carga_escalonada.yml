@@ -1,0 +1,17 @@
+config:
+  target: "http://localhost:8080"
+  phases:
+    - duration: 20
+      arrivalRate: 20
+      name: "Carga baja"
+    - duration: 20
+      arrivalRate: 50
+      name: "Carga media"
+    - duration: 20
+      arrivalRate: 100
+      name: "Carga alta"
+
+scenarios:
+  - flow:
+      - get:
+          url: "/"
